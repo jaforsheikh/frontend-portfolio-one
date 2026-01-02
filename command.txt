@@ -1,0 +1,11 @@
+echo "# frontend-portfolio-one" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M master
+git remote add origin https://github.com/jaforsheikh/frontend-portfolio-one.git
+git push -u origin master
+
+git remote add origin https://github.com/jaforsheikh/frontend-portfolio-one.git
+git branch -M master
+git push -u origin master
